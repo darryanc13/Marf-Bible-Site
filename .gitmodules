@@ -1,0 +1,3 @@
+[submodule "content/Marf-Guide"]
+	path = content/Marf-Guide
+	url = https://github.com/darryanc13/Marf-Guide.git
